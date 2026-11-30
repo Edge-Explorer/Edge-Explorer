@@ -11,7 +11,7 @@
 <br/>
 
 <p align="center">
-  <!-- START_VIEWS --><img src="https://img.shields.io/badge/Profile%20Views-4,816-6e40c9?style=for-the-badge&logo=github&logoColor=white" alt="Profile Views"/><!-- END_VIEWS -->
+  <!-- START_VIEWS --><img src="https://img.shields.io/badge/Profile%20Views-4,817-6e40c9?style=for-the-badge&logo=github&logoColor=white" alt="Profile Views"/><!-- END_VIEWS -->
   &nbsp;
   <a href="https://linkedin.com/in/karan-shelar-779381343">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
@@ -126,10 +126,10 @@ I engineer functional AI systems that bridge the gap between AI research and pra
 |--------|-------|
 | **Total Repositories** | 46 Public |
 | **Total Stars** | ⭐ 77 |
-| **Total Forks** | 🍴 8 |
+| **Total Forks** | 🍴 9 |
 | **Followers** | 👥 12 |
 | **Following** | 👤 4 |
-| **Last Updated** | November 30, 2026 at 12:35 AM UTC |
+| **Last Updated** | November 30, 2026 at 11:59 AM UTC |
 
 </div>
 <!-- END_STATS -->
